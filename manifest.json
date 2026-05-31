@@ -1,0 +1,26 @@
+{
+  "name": "财智 - 个人记账与财务规划",
+  "short_name": "财智",
+  "description": "个人记账与财务规划工具，支持收支记录、预算管理、财务目标、数据报表、投资理财追踪",
+  "start_url": "/finance-tracker/",
+  "scope": "/finance-tracker/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "lang": "zh-CN"
+}
